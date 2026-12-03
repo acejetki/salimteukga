@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>mobile preview</title>
+<style>
+html,body{margin:0;padding:0;background:#9a9a9a;}
+.wrap{padding:16px;display:flex;gap:16px;align-items:flex-start;}
+iframe{border:0;background:#fff;display:block;}
+#phone{width:390px;height:844px;box-shadow:0 2px 14px rgba(0,0,0,.35);}
+#full{width:390px;height:3400px;box-shadow:0 2px 14px rgba(0,0,0,.35);}
+</style></head>
+<body><div class="wrap">
+<iframe id="phone" src="/salimteukga/?v=p1"></iframe>
+<iframe id="full" src="/salimteukga/?v=p2"></iframe>
+</div>
+<script>
+document.getElementById('full').addEventListener('load',function(){
+  try{
+    var d=this.contentDocument, h=d.documentElement.scrollHeight;
+    this.style.height=h+'px';
+  }catch(e){}
+});
+</script>
+</body></html>
