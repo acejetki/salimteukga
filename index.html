@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>오늘의 살림특가</title>
-<meta name="description" content="영상에서 소개한 수입 살림템을 상품번호로 바로 찾아보세요. 오초몰 오늘의 살림특가 17종.">
+<meta name="description" content="영상에서 소개한 수입 살림템을 상품번호로 바로 찾아보세요. 오초몰·올리오올리바 오늘의 살림특가 17종.">
 <meta property="og:title" content="오늘의 살림특가">
 <meta property="og:description" content="영상 속 상품번호로 바로 찾아보세요! 3만원 이상 무료배송">
 <meta property="og:type" content="website">
@@ -52,6 +52,12 @@ main{max-width:720px;margin:0 auto;padding:14px 16px 28px;}
   font-weight:800;font-size:12px;padding:4px 9px;border-radius:999px;letter-spacing:-0.2px;
   box-shadow:0 1px 3px rgba(0,0,0,.10);
 }
+.card.top{border-color:#F0C878;}
+.tag{
+  position:absolute;top:8px;right:8px;z-index:2;background:var(--buy);color:#fff;
+  font-weight:800;font-size:11px;padding:3px 8px;border-radius:999px;letter-spacing:-0.2px;
+  box-shadow:0 1px 3px rgba(0,0,0,.10);
+}
 .card .pic{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block;}
 .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:6px;flex:1;}
 .brand{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;align-items:center;}
@@ -64,6 +70,7 @@ main{max-width:720px;margin:0 auto;padding:14px 16px 28px;}
 }
 .body h3 .tno{color:var(--buy);font-weight:900;letter-spacing:-0.3px;}
 .info{margin:0;font-size:11px;line-height:1.5;color:var(--sub);letter-spacing:-0.15px;word-break:keep-all;}
+.info b{color:var(--buy);font-weight:800;}
 .price{margin:0;font-weight:900;font-size:16px;letter-spacing:-0.3px;text-align:center;}
 .price em{font-style:normal;font-size:11px;font-weight:600;color:var(--buy);margin-left:4px;vertical-align:1px;}
 .btns{margin-top:auto;padding-top:2px;}
@@ -89,7 +96,7 @@ footer .disc{display:block;margin-top:7px;font-size:11px;line-height:1.6;color:#
 </header>
 
 <div class="ship">
-  <div>오초몰에서 <b>3만원 이상</b> 구매하면 <b><span class="free">무료배송</span></b>이에요!<br>가격은 12/6일 기준</div>
+  <div>오초몰·올리오올리바에서 <b>3만원 이상</b> 구매하면 <b><span class="free">무료배송</span></b>이에요!<br>가격은 12/6일 기준</div>
 </div>
 
 <div class="search">
@@ -99,160 +106,148 @@ footer .disc{display:block;margin-top:7px;font-size:11px;line-height:1.6;color:#
 <main>
   <div class="grid" id="grid">
 
-    <article class="card" data-n="1" data-q="헹켈 henckels henckels 스테인리스 채반 16cm 1개 채반 체 strainer colander 독일">
+    <article class="card top" data-n="1" data-q="푸에르타 데 라스 비야스 puerta de las villas 비야스 프리미엄 유기농 피쿠알 엑스트라버진 올리브오일 500ml 올리브유 오일 스페인 회원특가 할인">
       <span class="no">1번</span>
-      <img class="pic" src="images/1.png" alt="헹켈 스테인리스 채반 16cm" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇩🇪</span><span class="ko">헹켈</span><span class="en">HENCKELS</span></p>
-        <h3><span class="tno">1번 ·</span> 스테인리스 채반 16cm 1개</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=34&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_henckels_colander16" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="2" data-q="글래드 glad 매직랩 2개 매직랩 일반형 랩 밀봉랩 주방랩 2개 세트 미국">
-      <span class="no">2번</span>
-      <img class="pic" src="images/2.jpg" alt="글래드 매직랩 2개" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">글래드</span><span class="en">GLAD</span></p>
-        <h3><span class="tno">2번 ·</span> 매직랩 2개</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=16&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_glad_magicwrap_seal" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="3" data-q="스빈또 svinto 스틸울 수세미 3개 철수세미 수세미 스웨덴">
-      <span class="no">3번</span>
-      <img class="pic" src="images/3.png" alt="스빈또 스틸울 수세미 3개" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇸🇪</span><span class="ko">스빈또</span><span class="en">SVINTO</span></p>
-        <h3><span class="tno">3번 ·</span> 스틸울 수세미 3개</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=18&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_svinto_wool" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="4" data-q="스크럽대디 scrub daddy 컬러 수세미 3입 수세미 미국">
-      <span class="no">4번</span>
-      <img class="pic" src="images/4.jpg" alt="스크럽대디 컬러 수세미 3입" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">스크럽대디</span><span class="en">SCRUB DADDY</span></p>
-        <h3><span class="tno">4번 ·</span> 컬러 수세미 3입</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=19&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_scrubdaddy_color" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="5" data-q="스크럽마미 scrub mommy 양면 수세미 3입 수세미 미국">
-      <span class="no">5번</span>
-      <img class="pic" src="images/5.jpg" alt="스크럽마미 양면 수세미 3입" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">스크럽마미</span><span class="en">SCRUB MOMMY</span></p>
-        <h3><span class="tno">5번 ·</span> 양면 수세미 3입</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=20&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_scrubmommy_3p" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="6" data-q="오덱스 orthex 76l 리빙박스 정리함 수납박스 대형박스 핀란드">
-      <span class="no">6번</span>
-      <img class="pic" src="images/6.png" alt="오덱스 76L 리빙박스" loading="eager">
-      <div class="body">
-        <p class="brand"><span class="flag">🇫🇮</span><span class="ko">오덱스</span><span class="en">ORTHEX</span></p>
-        <h3><span class="tno">6번 ·</span> 76L 리빙박스</h3>
-        <p class="price">30,000원<em>무료배송</em></p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=21&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_odex76l_toy_storage" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="7" data-q="듀라렉스 duralex 맨하탄 컵 305ml 4개 유리컵 강화유리 프랑스">
-      <span class="no">7번</span>
-      <img class="pic" src="images/7.png" alt="듀라렉스 맨하탄 컵 305ml 4개" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇫🇷</span><span class="ko">듀라렉스</span><span class="en">DURALEX</span></p>
-        <h3><span class="tno">7번 ·</span> 맨하탄 컵 305ml 4개</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=32&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_duralex_manhattan" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="8" data-q="글래드 glad 매직백 4종 65장 지퍼백 밀폐백 비닐팩 미국">
-      <span class="no">8번</span>
-      <img class="pic" src="images/8.jpg" alt="글래드 매직백 4종 65장" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">글래드</span><span class="en">GLAD</span></p>
-        <h3><span class="tno">8번 ·</span> 매직백 4종 65장</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=88&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_glad_magicbag_65" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="9" data-q="레데커 redecker 타조깃 먼지털이 30cm 1개 먼지떨이 청소 독일">
-      <span class="no">9번</span>
-      <img class="pic" src="images/9.png" alt="레데커 타조깃 먼지털이 30cm" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇩🇪</span><span class="ko">레데커</span><span class="en">REDECKER</span></p>
-        <h3><span class="tno">9번 ·</span> 타조깃 먼지털이 30cm 1개</h3>
-        <p class="price">20,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=50&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_redecker_duster30" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="10" data-q="푸푸리 poo-pourri 홈푸리 325ml 실내방향제 섬유스프레이 미국">
-      <span class="no">10번</span>
-      <img class="pic" src="images/10.jpg" alt="푸푸리 홈푸리 325ml" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">푸푸리</span><span class="en">POO-POURRI</span></p>
-        <h3><span class="tno">10번 ·</span> 홈푸리 325ml</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=23&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_pourri_home_325" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="11" data-q="올비아 olivia 유기농 피쿠알 올리브오일 스틱 15ml 14포 올리브유 스페인">
-      <span class="no">11번</span>
-      <img class="pic" src="images/11.png" alt="올비아 유기농 피쿠알 올리브오일 스틱 15ml 14포" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇪🇸</span><span class="ko">올비아</span><span class="en">OLIVIA</span></p>
-        <h3><span class="tno">11번 ·</span> 유기농 피쿠알 올리브오일 스틱 15ml 14포</h3>
-        <p class="price">20,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=53&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_olivia_picual_stick" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="12" data-q="까사부가티 casa bugatti 디저트 포크 1개 커트러리 이탈리아">
-      <span class="no">12번</span>
-      <img class="pic" src="images/12.png" alt="까사부가티 디저트 포크 1개" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇮🇹</span><span class="ko">까사부가티</span><span class="en">CASA BUGATTI</span></p>
-        <h3><span class="tno">12번 ·</span> 디저트 포크 1개</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=37&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_casabugatti_dessertfork" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="13" data-q="첼리노 cellino 스파게티 no.5 500g 4봉 파스타 이탈리아">
-      <span class="no">13번</span>
-      <img class="pic" src="images/13.jpg" alt="첼리노 스파게티 No.5 500g 4봉" loading="lazy">
-      <div class="body">
-        <p class="brand"><span class="flag">🇮🇹</span><span class="ko">첼리노</span><span class="en">CELLINO</span></p>
-        <h3><span class="tno">13번 ·</span> 스파게티 No.5 500g 4봉</h3>
-        <p class="price">10,000원</p>
-        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=73&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=joosung_cellino_spaghetti5" target="_blank" rel="noopener">상품보러 가기</a></div>
-      </div>
-    </article>
-
-    <article class="card" data-n="14" data-q="푸에르타 데 라스 비야스 puerta de las villas 비야스 프리미엄 유기농 피쿠알 엑스트라버진 올리브오일 500ml 올리브유 오일 스페인">
-      <span class="no">14번</span>
-      <img class="pic" src="images/14.png" alt="비야스 프리미엄 유기농 피쿠알 엑스트라버진 올리브오일 500ml" loading="lazy">
+      <span class="tag">회원특가</span>
+      <img class="pic" src="images/1.png" alt="비야스 프리미엄 유기농 피쿠알 엑스트라버진 올리브오일 500ml" loading="eager">
       <div class="body">
         <p class="brand"><span class="flag">🇪🇸</span><span class="ko">비야스</span><span class="en" style="letter-spacing:0">PUERTA DE LAS VILLAS</span></p>
-        <h3><span class="tno">14번 ·</span> 유기농 피쿠알 엑스트라버진 올리브오일 500ml</h3>
-        <p class="price">10,000원<em>1인 1개</em></p>
-        <div class="btns"><a href="https://oliooliva.co/product/detail.html?product_no=323&amp;reco_id=5212366567%40k&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=deal_202612&amp;utm_content=joosung_villas500" target="_blank" rel="noopener">상품보러 가기</a></div>
+        <h3><span class="tno">1번 ·</span> 유기농 피쿠알 엑스트라버진 올리브오일 500ml</h3>
+        <p class="info">정가 65,000원 · <b>85% 할인</b><br>1인 1병 한정 · 3만원 이상 무료배송<br>15~17번과 합배송 추천</p>
+        <p class="price">10,000원<em>회원특가</em></p>
+        <div class="btns"><a href="https://oliooliva.co/product/detail.html?product_no=323&amp;reco_id=5212366567%40k&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=deal_202612&amp;utm_content=villas500" target="_blank" rel="noopener">상품보러 가기</a></div>
       </div>
     </article>
-
+    <article class="card" data-n="2" data-q="헹켈 henckels henckels 스테인리스 채반 16cm 1개 채반 체 strainer colander 독일">
+      <span class="no">2번</span>
+      <img class="pic" src="images/2.png" alt="헹켈 스테인리스 채반 16cm" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇩🇪</span><span class="ko">헹켈</span><span class="en">HENCKELS</span></p>
+        <h3><span class="tno">2번 ·</span> 스테인리스 채반 16cm 1개</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=34&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=henckels_colander16" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="3" data-q="글래드 glad 매직랩 2개 매직랩 일반형 랩 밀봉랩 주방랩 2개 세트 미국">
+      <span class="no">3번</span>
+      <img class="pic" src="images/3.jpg" alt="글래드 매직랩 2개" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">글래드</span><span class="en">GLAD</span></p>
+        <h3><span class="tno">3번 ·</span> 매직랩 2개</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=16&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=glad_magicwrap_seal" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="4" data-q="스빈또 svinto 스틸울 수세미 3개 철수세미 수세미 스웨덴">
+      <span class="no">4번</span>
+      <img class="pic" src="images/4.png" alt="스빈또 스틸울 수세미 3개" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇸🇪</span><span class="ko">스빈또</span><span class="en">SVINTO</span></p>
+        <h3><span class="tno">4번 ·</span> 스틸울 수세미 3개</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=18&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=svinto_wool" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="5" data-q="스크럽대디 scrub daddy 컬러 수세미 3입 수세미 미국">
+      <span class="no">5번</span>
+      <img class="pic" src="images/5.jpg" alt="스크럽대디 컬러 수세미 3입" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">스크럽대디</span><span class="en">SCRUB DADDY</span></p>
+        <h3><span class="tno">5번 ·</span> 컬러 수세미 3입</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=19&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=scrubdaddy_color" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="6" data-q="스크럽마미 scrub mommy 양면 수세미 3입 수세미 미국">
+      <span class="no">6번</span>
+      <img class="pic" src="images/6.jpg" alt="스크럽마미 양면 수세미 3입" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">스크럽마미</span><span class="en">SCRUB MOMMY</span></p>
+        <h3><span class="tno">6번 ·</span> 양면 수세미 3입</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=20&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=scrubmommy_3p" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="7" data-q="오덱스 orthex 76l 리빙박스 정리함 수납박스 대형박스 핀란드">
+      <span class="no">7번</span>
+      <img class="pic" src="images/7.png" alt="오덱스 76L 리빙박스" loading="eager">
+      <div class="body">
+        <p class="brand"><span class="flag">🇫🇮</span><span class="ko">오덱스</span><span class="en">ORTHEX</span></p>
+        <h3><span class="tno">7번 ·</span> 76L 리빙박스</h3>
+        <p class="price">30,000원<em>무료배송</em></p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=21&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=odex76l_toy_storage" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="8" data-q="듀라렉스 duralex 맨하탄 컵 305ml 4개 유리컵 강화유리 프랑스">
+      <span class="no">8번</span>
+      <img class="pic" src="images/8.png" alt="듀라렉스 맨하탄 컵 305ml 4개" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇫🇷</span><span class="ko">듀라렉스</span><span class="en">DURALEX</span></p>
+        <h3><span class="tno">8번 ·</span> 맨하탄 컵 305ml 4개</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=32&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=duralex_manhattan" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="9" data-q="글래드 glad 매직백 4종 65장 지퍼백 밀폐백 비닐팩 미국">
+      <span class="no">9번</span>
+      <img class="pic" src="images/9.jpg" alt="글래드 매직백 4종 65장" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">글래드</span><span class="en">GLAD</span></p>
+        <h3><span class="tno">9번 ·</span> 매직백 4종 65장</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=88&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=glad_magicbag_65" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="10" data-q="레데커 redecker 타조깃 먼지털이 30cm 1개 먼지떨이 청소 독일">
+      <span class="no">10번</span>
+      <img class="pic" src="images/10.png" alt="레데커 타조깃 먼지털이 30cm" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇩🇪</span><span class="ko">레데커</span><span class="en">REDECKER</span></p>
+        <h3><span class="tno">10번 ·</span> 타조깃 먼지털이 30cm 1개</h3>
+        <p class="price">20,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=50&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=redecker_duster30" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="11" data-q="푸푸리 poo-pourri 홈푸리 325ml 실내방향제 섬유스프레이 미국">
+      <span class="no">11번</span>
+      <img class="pic" src="images/11.jpg" alt="푸푸리 홈푸리 325ml" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇺🇸</span><span class="ko">푸푸리</span><span class="en">POO-POURRI</span></p>
+        <h3><span class="tno">11번 ·</span> 홈푸리 325ml</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=23&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=pourri_home_325" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="12" data-q="올비아 olivia 유기농 피쿠알 올리브오일 스틱 15ml 14포 올리브유 스페인">
+      <span class="no">12번</span>
+      <img class="pic" src="images/12.png" alt="올비아 유기농 피쿠알 올리브오일 스틱 15ml 14포" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇪🇸</span><span class="ko">올비아</span><span class="en">OLIVIA</span></p>
+        <h3><span class="tno">12번 ·</span> 유기농 피쿠알 올리브오일 스틱 15ml 14포</h3>
+        <p class="price">20,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=53&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=olivia_picual_stick" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="13" data-q="까사부가티 casa bugatti 디저트 포크 1개 커트러리 이탈리아">
+      <span class="no">13번</span>
+      <img class="pic" src="images/13.png" alt="까사부가티 디저트 포크 1개" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇮🇹</span><span class="ko">까사부가티</span><span class="en">CASA BUGATTI</span></p>
+        <h3><span class="tno">13번 ·</span> 디저트 포크 1개</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=37&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=casabugatti_dessertfork" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
+    <article class="card" data-n="14" data-q="첼리노 cellino 스파게티 no.5 500g 4봉 파스타 이탈리아">
+      <span class="no">14번</span>
+      <img class="pic" src="images/14.jpg" alt="첼리노 스파게티 No.5 500g 4봉" loading="lazy">
+      <div class="body">
+        <p class="brand"><span class="flag">🇮🇹</span><span class="ko">첼리노</span><span class="en">CELLINO</span></p>
+        <h3><span class="tno">14번 ·</span> 스파게티 No.5 500g 4봉</h3>
+        <p class="price">10,000원</p>
+        <div class="btns"><a href="https://ofchoice.co.kr/product/detail.html?product_no=73&amp;utm_source=githubpage&amp;utm_medium=bio&amp;utm_campaign=weekend_202611&amp;utm_content=cellino_spaghetti5" target="_blank" rel="noopener">상품보러 가기</a></div>
+      </div>
+    </article>
     <article class="card" data-n="15" data-q="페노메날 phenomenal 유기농 미니 20ml 엑스트라버진 올리브오일 올리브유 오일 스페인">
       <span class="no">15번</span>
       <img class="pic" src="images/15.jpg" alt="페노메날 유기농 엑스트라버진 올리브오일 미니 20ml" loading="lazy">
@@ -263,7 +258,6 @@ footer .disc{display:block;margin-top:7px;font-size:11px;line-height:1.6;color:#
         <div class="btns"><a href="https://oliooliva.co/product/detail.html?product_no=157&amp;reco_id=5212366567%40k&amp;utm_source=salimteukga&amp;utm_medium=bio&amp;utm_campaign=deal_202612&amp;utm_content=phenomenal20ml" target="_blank" rel="noopener">상품보러 가기</a></div>
       </div>
     </article>
-
     <article class="card" data-n="16" data-q="파마코 pamako 생식 유기농 엑스트라버진 올리브오일 250ml 올리브유 오일 그리스">
       <span class="no">16번</span>
       <img class="pic" src="images/16.png" alt="파마코 생식 유기농 엑스트라버진 올리브오일 250ml" loading="lazy">
@@ -274,7 +268,6 @@ footer .disc{display:block;margin-top:7px;font-size:11px;line-height:1.6;color:#
         <div class="btns"><a href="https://oliooliva.co/product/detail.html?product_no=13&amp;reco_id=5212366567%40k&amp;utm_source=salimteukga&amp;utm_medium=bio&amp;utm_campaign=deal_202612&amp;utm_content=pamako250ml" target="_blank" rel="noopener">상품보러 가기</a></div>
       </div>
     </article>
-
     <article class="card" data-n="17" data-q="밀리언버드 millionbird 카솔리 casoli 아르보사나 arbosana 엑스트라버진 올리브오일 2l 2리터 2000ml 올리브유 오일 스페인 카탈루냐 대용량">
       <span class="no">17번</span>
       <img class="pic" src="images/17.png" alt="밀리언버드 카솔리 엑스트라버진 올리브오일 2L" loading="lazy">
@@ -293,9 +286,9 @@ footer .disc{display:block;margin-top:7px;font-size:11px;line-height:1.6;color:#
 </main>
 
 <footer>
-  오늘의 살림특가 · <a href="https://ofchoice.co.kr" target="_blank" rel="noopener">오초몰(ofchoice.co.kr)</a><br>
+  오늘의 살림특가 · <a href="https://ofchoice.co.kr" target="_blank" rel="noopener">오초몰(ofchoice.co.kr)</a> · <a href="https://oliooliva.co" target="_blank" rel="noopener">올리오올리바(oliooliva.co)</a><br>
   3만원 이상 무료배송 · 가격은 12/6일 기준이며 판매처 사정에 따라 바뀔 수 있어요.
-  <span class="disc">※ 14~17번 추천 링크를 통한 구매 시 일정 수수료를 제공받습니다.</span>
+  <span class="disc">※ 1번, 15~17번 추천 링크를 통한 구매 시 일정 수수료를 제공받습니다.</span>
 </footer>
 
 <script>
